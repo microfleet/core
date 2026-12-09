@@ -33,7 +33,7 @@
     "@microfleet/core-types": "workspace:^",
     "@microfleet/plugin-logger": "workspace:^",
     "debug": "^4.4.0",
-    "glob": "^11.0.1",
+    "glob": "^14.0.0",
     "sort-by": "^1.2.0"
   },
   "devDependencies": {
